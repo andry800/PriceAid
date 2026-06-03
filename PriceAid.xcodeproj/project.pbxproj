@@ -1,0 +1,535 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1FD655362C83191000DC9AAB /* PriceAidApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD655352C83191000DC9AAB /* PriceAidApp.swift */; };
+		1FD655382C83191000DC9AAB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD655372C83191000DC9AAB /* ContentView.swift */; };
+		1FD6553C2C83191200DC9AAB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1FD6553B2C83191200DC9AAB /* Assets.xcassets */; };
+		1FD6553F2C83191200DC9AAB /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1FD6553E2C83191200DC9AAB /* Preview Assets.xcassets */; };
+		1FD655492C8319A300DC9AAB /* DataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD655482C8319A300DC9AAB /* DataManager.swift */; };
+		1FD6554B2C8319BA00DC9AAB /* ScansioneManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD6554A2C8319BA00DC9AAB /* ScansioneManager.swift */; };
+		1FD6554D2C8319DC00DC9AAB /* Sinonimo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD6554C2C8319DC00DC9AAB /* Sinonimo.swift */; };
+		1FD6554F2C8319EE00DC9AAB /* RigaScontrino.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD6554E2C8319EE00DC9AAB /* RigaScontrino.swift */; };
+		1FD655512C8319FB00DC9AAB /* Prodotto.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD655502C8319FB00DC9AAB /* Prodotto.swift */; };
+		1FD655532C831A1200DC9AAB /* Negozio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD655522C831A1200DC9AAB /* Negozio.swift */; };
+		1FD655552C831A2100DC9AAB /* Scontrino.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD655542C831A2100DC9AAB /* Scontrino.swift */; };
+		1FD6555B2C831A9800DC9AAB /* SelezionaImmagineVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD6555A2C831A9800DC9AAB /* SelezionaImmagineVIEW.swift */; };
+		1FD6555D2C831AAE00DC9AAB /* ImmagineFullScreenVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD6555C2C831AAE00DC9AAB /* ImmagineFullScreenVIEW.swift */; };
+		1FD6555F2C831AC000DC9AAB /* ModificaScontrinoVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD6555E2C831AC000DC9AAB /* ModificaScontrinoVIEW.swift */; };
+		1FD655612C831AD200DC9AAB /* AggiungiArticoloAlertVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD655602C831AD200DC9AAB /* AggiungiArticoloAlertVIEW.swift */; };
+		1FD655632C831AED00DC9AAB /* ScansionaVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD655622C831AED00DC9AAB /* ScansionaVIEW.swift */; };
+		1FD655662C831B0E00DC9AAB /* ImmagineScansioneVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD655652C831B0E00DC9AAB /* ImmagineScansioneVIEW.swift */; };
+		1FD655682C831B2600DC9AAB /* ElementiScontrinoVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD655672C831B2600DC9AAB /* ElementiScontrinoVIEW.swift */; };
+		1FD6556B2C831B7900DC9AAB /* PanoramicaVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD6556A2C831B7900DC9AAB /* PanoramicaVIEW.swift */; };
+		1FD6556D2C831B8A00DC9AAB /* StatisticheProdottoVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD6556C2C831B8A00DC9AAB /* StatisticheProdottoVIEW.swift */; };
+		1FD655712C831BB800DC9AAB /* MonitoraVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD655702C831BB800DC9AAB /* MonitoraVIEW.swift */; };
+		1FD655732C831BDA00DC9AAB /* FiltriScontriniVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD655722C831BDA00DC9AAB /* FiltriScontriniVIEW.swift */; };
+		1FD655752C831BEE00DC9AAB /* ModificaProdottoVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD655742C831BEE00DC9AAB /* ModificaProdottoVIEW.swift */; };
+		1FD655772C831C0600DC9AAB /* ListaProdottiVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD655762C831C0600DC9AAB /* ListaProdottiVIEW.swift */; };
+		1FD655792C831C2800DC9AAB /* ListaScontriniVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD655782C831C2800DC9AAB /* ListaScontriniVIEW.swift */; };
+		1FD6557B2C831C4C00DC9AAB /* GestioneSinonimiVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD6557A2C831C4C00DC9AAB /* GestioneSinonimiVIEW.swift */; };
+		1FD6557D2C831C6400DC9AAB /* ScontrinoVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD6557C2C831C6400DC9AAB /* ScontrinoVIEW.swift */; };
+		1FD6557F2C831C8100DC9AAB /* ProdottoVIEW.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD6557E2C831C8100DC9AAB /* ProdottoVIEW.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1FD655322C83191000DC9AAB /* PriceAid.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PriceAid.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1FD655352C83191000DC9AAB /* PriceAidApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceAidApp.swift; sourceTree = "<group>"; };
+		1FD655372C83191000DC9AAB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		1FD6553B2C83191200DC9AAB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1FD6553E2C83191200DC9AAB /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		1FD655482C8319A300DC9AAB /* DataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataManager.swift; sourceTree = "<group>"; };
+		1FD6554A2C8319BA00DC9AAB /* ScansioneManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScansioneManager.swift; sourceTree = "<group>"; };
+		1FD6554C2C8319DC00DC9AAB /* Sinonimo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sinonimo.swift; sourceTree = "<group>"; };
+		1FD6554E2C8319EE00DC9AAB /* RigaScontrino.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RigaScontrino.swift; sourceTree = "<group>"; };
+		1FD655502C8319FB00DC9AAB /* Prodotto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Prodotto.swift; sourceTree = "<group>"; };
+		1FD655522C831A1200DC9AAB /* Negozio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Negozio.swift; sourceTree = "<group>"; };
+		1FD655542C831A2100DC9AAB /* Scontrino.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scontrino.swift; sourceTree = "<group>"; };
+		1FD6555A2C831A9800DC9AAB /* SelezionaImmagineVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelezionaImmagineVIEW.swift; sourceTree = "<group>"; };
+		1FD6555C2C831AAE00DC9AAB /* ImmagineFullScreenVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImmagineFullScreenVIEW.swift; sourceTree = "<group>"; };
+		1FD6555E2C831AC000DC9AAB /* ModificaScontrinoVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModificaScontrinoVIEW.swift; sourceTree = "<group>"; };
+		1FD655602C831AD200DC9AAB /* AggiungiArticoloAlertVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AggiungiArticoloAlertVIEW.swift; sourceTree = "<group>"; };
+		1FD655622C831AED00DC9AAB /* ScansionaVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScansionaVIEW.swift; sourceTree = "<group>"; };
+		1FD655652C831B0E00DC9AAB /* ImmagineScansioneVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImmagineScansioneVIEW.swift; sourceTree = "<group>"; };
+		1FD655672C831B2600DC9AAB /* ElementiScontrinoVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElementiScontrinoVIEW.swift; sourceTree = "<group>"; };
+		1FD6556A2C831B7900DC9AAB /* PanoramicaVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanoramicaVIEW.swift; sourceTree = "<group>"; };
+		1FD6556C2C831B8A00DC9AAB /* StatisticheProdottoVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticheProdottoVIEW.swift; sourceTree = "<group>"; };
+		1FD655702C831BB800DC9AAB /* MonitoraVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitoraVIEW.swift; sourceTree = "<group>"; };
+		1FD655722C831BDA00DC9AAB /* FiltriScontriniVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FiltriScontriniVIEW.swift; sourceTree = "<group>"; };
+		1FD655742C831BEE00DC9AAB /* ModificaProdottoVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModificaProdottoVIEW.swift; sourceTree = "<group>"; };
+		1FD655762C831C0600DC9AAB /* ListaProdottiVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListaProdottiVIEW.swift; sourceTree = "<group>"; };
+		1FD655782C831C2800DC9AAB /* ListaScontriniVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListaScontriniVIEW.swift; sourceTree = "<group>"; };
+		1FD6557A2C831C4C00DC9AAB /* GestioneSinonimiVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestioneSinonimiVIEW.swift; sourceTree = "<group>"; };
+		1FD6557C2C831C6400DC9AAB /* ScontrinoVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScontrinoVIEW.swift; sourceTree = "<group>"; };
+		1FD6557E2C831C8100DC9AAB /* ProdottoVIEW.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProdottoVIEW.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1FD6552F2C83191000DC9AAB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1FD655292C83191000DC9AAB = {
+			isa = PBXGroup;
+			children = (
+				1FD655342C83191000DC9AAB /* PriceAid */,
+				1FD655332C83191000DC9AAB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1FD655332C83191000DC9AAB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1FD655322C83191000DC9AAB /* PriceAid.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1FD655342C83191000DC9AAB /* PriceAid */ = {
+			isa = PBXGroup;
+			children = (
+				1FD655352C83191000DC9AAB /* PriceAidApp.swift */,
+				1FD655372C83191000DC9AAB /* ContentView.swift */,
+				1FD655452C83197A00DC9AAB /* Model */,
+				1FD655472C83199100DC9AAB /* Logical */,
+				1FD655462C83198000DC9AAB /* View */,
+				1FD6553B2C83191200DC9AAB /* Assets.xcassets */,
+				1FD6553D2C83191200DC9AAB /* Preview Content */,
+			);
+			path = PriceAid;
+			sourceTree = "<group>";
+		};
+		1FD6553D2C83191200DC9AAB /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				1FD6553E2C83191200DC9AAB /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		1FD655452C83197A00DC9AAB /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				1FD655502C8319FB00DC9AAB /* Prodotto.swift */,
+				1FD655522C831A1200DC9AAB /* Negozio.swift */,
+				1FD655542C831A2100DC9AAB /* Scontrino.swift */,
+				1FD6554E2C8319EE00DC9AAB /* RigaScontrino.swift */,
+				1FD6554C2C8319DC00DC9AAB /* Sinonimo.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		1FD655462C83198000DC9AAB /* View */ = {
+			isa = PBXGroup;
+			children = (
+				1FD655592C831A7D00DC9AAB /* ViewDiUtilita */,
+				1FD655582C831A7600DC9AAB /* Scansiona */,
+				1FD655572C831A6F00DC9AAB /* Monitora */,
+				1FD655562C831A6700DC9AAB /* Panoramica */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		1FD655472C83199100DC9AAB /* Logical */ = {
+			isa = PBXGroup;
+			children = (
+				1FD655482C8319A300DC9AAB /* DataManager.swift */,
+				1FD6554A2C8319BA00DC9AAB /* ScansioneManager.swift */,
+			);
+			path = Logical;
+			sourceTree = "<group>";
+		};
+		1FD655562C831A6700DC9AAB /* Panoramica */ = {
+			isa = PBXGroup;
+			children = (
+				1FD6556A2C831B7900DC9AAB /* PanoramicaVIEW.swift */,
+				1FD655692C831B6700DC9AAB /* Screen */,
+			);
+			path = Panoramica;
+			sourceTree = "<group>";
+		};
+		1FD655572C831A6F00DC9AAB /* Monitora */ = {
+			isa = PBXGroup;
+			children = (
+				1FD655702C831BB800DC9AAB /* MonitoraVIEW.swift */,
+				1FD6556F2C831BA900DC9AAB /* Screen */,
+				1FD6556E2C831BA000DC9AAB /* Shared */,
+			);
+			path = Monitora;
+			sourceTree = "<group>";
+		};
+		1FD655582C831A7600DC9AAB /* Scansiona */ = {
+			isa = PBXGroup;
+			children = (
+				1FD655622C831AED00DC9AAB /* ScansionaVIEW.swift */,
+				1FD655642C831AF400DC9AAB /* Shared */,
+			);
+			path = Scansiona;
+			sourceTree = "<group>";
+		};
+		1FD655592C831A7D00DC9AAB /* ViewDiUtilita */ = {
+			isa = PBXGroup;
+			children = (
+				1FD6555A2C831A9800DC9AAB /* SelezionaImmagineVIEW.swift */,
+				1FD6555C2C831AAE00DC9AAB /* ImmagineFullScreenVIEW.swift */,
+				1FD6555E2C831AC000DC9AAB /* ModificaScontrinoVIEW.swift */,
+				1FD655602C831AD200DC9AAB /* AggiungiArticoloAlertVIEW.swift */,
+			);
+			path = ViewDiUtilita;
+			sourceTree = "<group>";
+		};
+		1FD655642C831AF400DC9AAB /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				1FD655652C831B0E00DC9AAB /* ImmagineScansioneVIEW.swift */,
+				1FD655672C831B2600DC9AAB /* ElementiScontrinoVIEW.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		1FD655692C831B6700DC9AAB /* Screen */ = {
+			isa = PBXGroup;
+			children = (
+				1FD6556C2C831B8A00DC9AAB /* StatisticheProdottoVIEW.swift */,
+			);
+			path = Screen;
+			sourceTree = "<group>";
+		};
+		1FD6556E2C831BA000DC9AAB /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				1FD655722C831BDA00DC9AAB /* FiltriScontriniVIEW.swift */,
+				1FD655742C831BEE00DC9AAB /* ModificaProdottoVIEW.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		1FD6556F2C831BA900DC9AAB /* Screen */ = {
+			isa = PBXGroup;
+			children = (
+				1FD655762C831C0600DC9AAB /* ListaProdottiVIEW.swift */,
+				1FD655782C831C2800DC9AAB /* ListaScontriniVIEW.swift */,
+				1FD6557A2C831C4C00DC9AAB /* GestioneSinonimiVIEW.swift */,
+				1FD6557C2C831C6400DC9AAB /* ScontrinoVIEW.swift */,
+				1FD6557E2C831C8100DC9AAB /* ProdottoVIEW.swift */,
+			);
+			path = Screen;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1FD655312C83191000DC9AAB /* PriceAid */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1FD655422C83191200DC9AAB /* Build configuration list for PBXNativeTarget "PriceAid" */;
+			buildPhases = (
+				1FD6552E2C83191000DC9AAB /* Sources */,
+				1FD6552F2C83191000DC9AAB /* Frameworks */,
+				1FD655302C83191000DC9AAB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PriceAid;
+			productName = PriceAid;
+			productReference = 1FD655322C83191000DC9AAB /* PriceAid.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1FD6552A2C83191000DC9AAB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					1FD655312C83191000DC9AAB = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 1FD6552D2C83191000DC9AAB /* Build configuration list for PBXProject "PriceAid" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1FD655292C83191000DC9AAB;
+			productRefGroup = 1FD655332C83191000DC9AAB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1FD655312C83191000DC9AAB /* PriceAid */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1FD655302C83191000DC9AAB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1FD6553F2C83191200DC9AAB /* Preview Assets.xcassets in Resources */,
+				1FD6553C2C83191200DC9AAB /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1FD6552E2C83191000DC9AAB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1FD6554B2C8319BA00DC9AAB /* ScansioneManager.swift in Sources */,
+				1FD6556D2C831B8A00DC9AAB /* StatisticheProdottoVIEW.swift in Sources */,
+				1FD655532C831A1200DC9AAB /* Negozio.swift in Sources */,
+				1FD655752C831BEE00DC9AAB /* ModificaProdottoVIEW.swift in Sources */,
+				1FD6554D2C8319DC00DC9AAB /* Sinonimo.swift in Sources */,
+				1FD655732C831BDA00DC9AAB /* FiltriScontriniVIEW.swift in Sources */,
+				1FD6556B2C831B7900DC9AAB /* PanoramicaVIEW.swift in Sources */,
+				1FD655772C831C0600DC9AAB /* ListaProdottiVIEW.swift in Sources */,
+				1FD655712C831BB800DC9AAB /* MonitoraVIEW.swift in Sources */,
+				1FD6557B2C831C4C00DC9AAB /* GestioneSinonimiVIEW.swift in Sources */,
+				1FD655682C831B2600DC9AAB /* ElementiScontrinoVIEW.swift in Sources */,
+				1FD655632C831AED00DC9AAB /* ScansionaVIEW.swift in Sources */,
+				1FD655612C831AD200DC9AAB /* AggiungiArticoloAlertVIEW.swift in Sources */,
+				1FD655792C831C2800DC9AAB /* ListaScontriniVIEW.swift in Sources */,
+				1FD655382C83191000DC9AAB /* ContentView.swift in Sources */,
+				1FD655492C8319A300DC9AAB /* DataManager.swift in Sources */,
+				1FD655512C8319FB00DC9AAB /* Prodotto.swift in Sources */,
+				1FD6555F2C831AC000DC9AAB /* ModificaScontrinoVIEW.swift in Sources */,
+				1FD6557D2C831C6400DC9AAB /* ScontrinoVIEW.swift in Sources */,
+				1FD6554F2C8319EE00DC9AAB /* RigaScontrino.swift in Sources */,
+				1FD6557F2C831C8100DC9AAB /* ProdottoVIEW.swift in Sources */,
+				1FD655662C831B0E00DC9AAB /* ImmagineScansioneVIEW.swift in Sources */,
+				1FD6555D2C831AAE00DC9AAB /* ImmagineFullScreenVIEW.swift in Sources */,
+				1FD6555B2C831A9800DC9AAB /* SelezionaImmagineVIEW.swift in Sources */,
+				1FD655362C83191000DC9AAB /* PriceAidApp.swift in Sources */,
+				1FD655552C831A2100DC9AAB /* Scontrino.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1FD655402C83191200DC9AAB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1FD655412C83191200DC9AAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1FD655432C83191200DC9AAB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"PriceAid/Preview Content\"";
+				DEVELOPMENT_TEAM = GM38FUJ23D;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = it.lucasantoro.PriceAid;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1FD655442C83191200DC9AAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"PriceAid/Preview Content\"";
+				DEVELOPMENT_TEAM = GM38FUJ23D;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = it.lucasantoro.PriceAid;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1FD6552D2C83191000DC9AAB /* Build configuration list for PBXProject "PriceAid" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1FD655402C83191200DC9AAB /* Debug */,
+				1FD655412C83191200DC9AAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1FD655422C83191200DC9AAB /* Build configuration list for PBXNativeTarget "PriceAid" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1FD655432C83191200DC9AAB /* Debug */,
+				1FD655442C83191200DC9AAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1FD6552A2C83191000DC9AAB /* Project object */;
+}
