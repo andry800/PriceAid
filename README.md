@@ -79,13 +79,13 @@ I also contributed to the design and implementation of some user interface scree
 
 ## Technologies Used
 
-- **Swift** — main programming language.
-- **SwiftUI** — user interface development.
-- **Vision** — receipt detection and OCR.
-- **SwiftData** — local data persistence.
-- **Swift Charts** — interactive charts and statistics.
-- **Xcode** — development environment.
-- **iOS Simulator / iPad** — testing environment.
+- **Swift** - main programming language.
+- **SwiftUI** - user interface development.
+- **Vision** - receipt detection and OCR.
+- **SwiftData** - local data persistence.
+- **Swift Charts** - interactive charts and statistics.
+- **Xcode** - development environment.
+- **iOS Simulator / iPad** - testing environment.
 
 ## Architecture
 
@@ -121,9 +121,9 @@ Manages the application data and provides methods for saving, updating, deleting
 
 The main sections of the application are:
 
-- **Scansiona** — receipt acquisition and automatic extraction;
-- **Monitora** — saved receipts and products management;
-- **Panoramica** — expense statistics and charts.
+- **Scansiona** - receipt acquisition and automatic extraction;
+- **Monitora** - saved receipts and products management;
+- **Panoramica** - expense statistics and charts.
 
 ## Future Improvements
 
@@ -139,4 +139,4 @@ Possible future extensions include:
 ## Author
 
 **Andrea Pisaturo**  
-Computer Engineering graduate — University of Salerno
+Computer Engineering graduate - University of Salerno
